@@ -45,7 +45,7 @@ export function Tutorial() {
     rev.value++;
   };
   return (
-    <aside class="hint-card" data-testid="tutorial" role="status">
+    <div class="hint-card" data-testid="tutorial" role="status">
       <div class="spread">
         <h3>
           {t('tut.title')} {step + 1}/{STEPS}
@@ -106,6 +106,6 @@ export function Tutorial() {
           </>
         )}
       </div>
-    </aside>
+    </div>
   );
 }
