@@ -2,7 +2,7 @@
 
 Klidná obchodně-průzkumná hra o malé lodi v procedurálně generované galaxii. Obchoduješ, plníš zakázky, zkoumáš neznámé systémy, těžíš a vylepšuješ loď. Běží **v prohlížeči** (PC, tablet i mobil), jde nainstalovat jako aplikace a hrát **úplně offline**. Všechno, co vidíš a slyšíš, vzniká v kódu: planety jsou shadery, lodě vektorové siluety, zvuk se syntetizuje za běhu.
 
-> Verze **3 (oživení a nový start)**: loď, náklad, obchod, průzkum (v1), **boj a posádka** (v2) a nyní **živá scéna systému** (tvoje loď, provoz, zoom a posun), **animace** (skok, sken, těžba, sonda, obchod) a **nový začátek s výběrem první lodi**. Základna, frakce a konce přijdou později (viz [docs/DECISIONS.md](docs/DECISIONS.md)).
+> Verze **3 (oživení a nový start)**: loď, náklad, obchod, průzkum (v1), **boj a posádka** (v2) a nyní **živá scéna systému** (tvoje loď, provoz, zoom a posun), **animace** (skok, sken, těžba, sonda, obchod) a **nový začátek s výběrem první lodi**. Základna, frakce a konce přijdou později.
 
 ![Mapa galaxie](docs/screenshots/desktop-map.png)
 
@@ -129,7 +129,7 @@ Pro vlastní server stačí obsah `dist/` vystavit jako statické soubory (`BASE
 - `src/ui`: Preact + Signals, česky přes slovník `src/i18n/cs.ts`.
 - `src/sim`: boti a balanční simulátor (`npm run balance`).
 
-Podrobněji: [docs/DESIGN.md](docs/DESIGN.md) (systémy a vzorce), [docs/DECISIONS.md](docs/DECISIONS.md) (rozhodnutí), [docs/balance.md](docs/balance.md) (vyváženost), [docs/REVIEW-v1.md](docs/REVIEW-v1.md) (revize), [CLAUDE.md](CLAUDE.md) (jak přidat modul, zboží, událost…).
+Podrobněji: [docs/balance.md](docs/balance.md) (vyváženost), [CLAUDE.md](CLAUDE.md) (jak přidat modul, zboží, událost…).
 
 ## Licence
 

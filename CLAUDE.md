@@ -120,3 +120,12 @@ docs/           DESIGN.md, DECISIONS.md, balance.md, REVIEW-v1.md, screenshots/
 ## Ladění balancu
 
 Konstanty jsou v `src/core/tuning.ts` (ceny paliva, rozpětí, clo, elasticita, rychlost návratu zásob), v `content/` (ceny zboží a modulů) a ve vzorcích v `contracts.ts` (odměny). Po změně spusť `npm run balance` a zkontroluj tabulku strategií a test smyčky zisku v `docs/balance.md`: pozdní okruhy fixní trasy musí mít nulový nebo záporný zisk.
+
+## Interní dokumentace
+
+Interní dokumentace projektu (specifikace, návrhy, plány, rozhodnutí, revize,
+poznámky k ověření, pracovní poznámky) se v tomto repozitáři nevede. Je
+v repozitáři interní dokumentace na Forgejo, ve složce `Driftline/`. Hledej ji tam
+a nové interní dokumenty zakládej tam, ne sem. V tomto repozitáři je jen veřejná
+dokumentace (README, CHANGELOG, referenční dokumentace pro uživatele
+a přispěvatele).
