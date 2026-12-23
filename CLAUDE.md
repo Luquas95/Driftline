@@ -34,7 +34,7 @@ src/i18n/       t(), cs.ts (slovník); texty událostí jsou v content/events.ts
 src/sim/        boti (bots.ts) a balanční simulátor (balance.ts)
 src/persist/    IndexedDB ukládání
 tests/          Vitest (jádro)       e2e/   Playwright (E2E + vizuální snapshoty)
-docs/           DESIGN.md, DECISIONS.md, balance.md, REVIEW-v1.md, screenshots/
+docs/           screenshots/
 ```
 
 ## Pravidla
@@ -48,7 +48,7 @@ docs/           DESIGN.md, DECISIONS.md, balance.md, REVIEW-v1.md, screenshots/
 
 ## Jak přidat…
 
-**Zboží:** řádek v `src/content/goods.ts` (cena, jedn./buňku, hmotnost, štítky, případně `inputs` receptury). Přidej `good.<id>` do `cs.ts`. Zkontroluj `docs/balance.md` (`npm run balance`).
+**Zboží:** řádek v `src/content/goods.ts` (cena, jedn./buňku, hmotnost, štítky, případně `inputs` receptury). Přidej `good.<id>` do `cs.ts`. Zkontroluj `balance.md` (`npm run balance`).
 
 **Modul:** rodina v `FAMILIES` v `src/content/modules.ts` (druh, velikosti, hlavní hodnota, spotřeba, režim `always`/`active`, hmotnost, cena, opotřebení). Nový *druh* (`ModuleKind`) vyžaduje ještě `case` v `computeShipStats` (`ship.ts`), `moduleStat` (`ui/moduleInfo.ts`), kreslení v `render/shipgen.ts` a `mod.<druh>` v `cs.ts`.
 
@@ -111,7 +111,7 @@ docs/           DESIGN.md, DECISIONS.md, balance.md, REVIEW-v1.md, screenshots/
 | `npm test` / `npm run test:cov` | Vitest (jádro), pokrytí |
 | `npm run test:e2e` | Playwright (desktop 1440×900, mobil 390×844); v sandboxu je Chromium předinstalovaný, **nespouštěj `playwright install`** |
 | `npx playwright test e2e/visual.spec.ts --update-snapshots` | přegeneruje referenční snímky |
-| `npm run balance -- --seeds 10 --days 120` | balanční simulátor (obchod i boj), zapíše `docs/balance.md` |
+| `npm run balance -- --seeds 10 --days 120` | balanční simulátor (obchod i boj), zapíše `balance.md` (mimo git) |
 | `npx tsx scripts/combat-balance.ts` | rychlá matice výher zbraní (AI proti AI) |
 | `npm run lint` / `npm run format` | ESLint + Prettier |
 | `node scripts/make-icons.mjs` | znovu vytvoří PNG ikony PWA |
@@ -119,4 +119,13 @@ docs/           DESIGN.md, DECISIONS.md, balance.md, REVIEW-v1.md, screenshots/
 
 ## Ladění balancu
 
-Konstanty jsou v `src/core/tuning.ts` (ceny paliva, rozpětí, clo, elasticita, rychlost návratu zásob), v `content/` (ceny zboží a modulů) a ve vzorcích v `contracts.ts` (odměny). Po změně spusť `npm run balance` a zkontroluj tabulku strategií a test smyčky zisku v `docs/balance.md`: pozdní okruhy fixní trasy musí mít nulový nebo záporný zisk.
+Konstanty jsou v `src/core/tuning.ts` (ceny paliva, rozpětí, clo, elasticita, rychlost návratu zásob), v `content/` (ceny zboží a modulů) a ve vzorcích v `contracts.ts` (odměny). Po změně spusť `npm run balance` a zkontroluj tabulku strategií a test smyčky zisku v `balance.md`: pozdní okruhy fixní trasy musí mít nulový nebo záporný zisk.
+
+## Interní dokumentace
+
+Interní dokumentace projektu (specifikace, návrhy, plány, rozhodnutí, revize,
+poznámky k ověření, pracovní poznámky) se v tomto repozitáři nevede. Je
+v repozitáři interní dokumentace na Forgejo, ve složce `Driftline/`. Hledej ji tam
+a nové interní dokumenty zakládej tam, ne sem. V tomto repozitáři je jen veřejná
+dokumentace (README, CHANGELOG, referenční dokumentace pro uživatele
+a přispěvatele).

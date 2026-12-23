@@ -1,4 +1,4 @@
-/** Central tuning constants. Documented in docs/DESIGN.md. */
+/** Central tuning constants. Documented in DESIGN in the internal docs. */
 export const T = {
   /** Capital of a new game by difficulty (prices setting): the first ship is bought from it. */
   startCapital: { easy: 60000, normal: 40000, hard: 25000 },

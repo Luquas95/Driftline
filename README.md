@@ -2,7 +2,7 @@
 
 Klidná obchodně-průzkumná hra o malé lodi v procedurálně generované galaxii. Obchoduješ, plníš zakázky, zkoumáš neznámé systémy, těžíš a vylepšuješ loď. Běží **v prohlížeči** (PC, tablet i mobil), jde nainstalovat jako aplikace a hrát **úplně offline**. Všechno, co vidíš a slyšíš, vzniká v kódu: planety jsou shadery, lodě vektorové siluety, zvuk se syntetizuje za běhu.
 
-> Verze **3 (oživení a nový start)**: loď, náklad, obchod, průzkum (v1), **boj a posádka** (v2) a nyní **živá scéna systému** (tvoje loď, provoz, zoom a posun), **animace** (skok, sken, těžba, sonda, obchod) a **nový začátek s výběrem první lodi**. Základna, frakce a konce přijdou později (viz [docs/DECISIONS.md](docs/DECISIONS.md)).
+> Verze **3 (oživení a nový start)**: loď, náklad, obchod, průzkum (v1), **boj a posádka** (v2) a nyní **živá scéna systému** (tvoje loď, provoz, zoom a posun), **animace** (skok, sken, těžba, sonda, obchod) a **nový začátek s výběrem první lodi**. Základna, frakce a konce přijdou později.
 
 ![Mapa galaxie](docs/screenshots/desktop-map.png)
 
@@ -54,7 +54,7 @@ Klidná obchodně-průzkumná hra o malé lodi v procedurálně generované gala
 5. **Průzkum a těžba:** skenuj systém, povrch těles a použij sondy. Ložiska těžíš s odstupňovaným rizikem (vyšší intenzita = víc suroviny, víc paliva, víc rizika) a výnos na jednom místě klesá. Průzkumná data prodávej v kartografii (v neprobádaných oblastech platí nejvíc).
 6. **Loď:** moduly spotřebovávají energii z reaktoru, některé zlepšují jen sousední sloty, všechno se opotřebovává. V loděnici vidíš před koupí změnu vlastností zeleně a červeně.
 7. **Posádka:** obrazovka *Posádka* (`P`). Ve stanici najímáš lidi šesti ras (každá má vlastnosti: dýchání, oheň, opravy, boj zblízka, zásoby, společenský vliv) a rolí (pilot, inženýr, střelec, lékař, obchodník, vědec). Dovednosti rostou používáním. Každý den se platí mzdy a jí se zásoby; nevyplacená mzda a hlad srážejí morálku a lidé pak odcházejí nebo se vzbouří. Počet lidí omezují lůžka (trup + ubikace). Vzácní **důstojníci** mají zvláštní schopnost a vlastní příběh.
-8. **Boj:** po skoku tě může zastavit pirát, lovec odměn, celnice, vrak s obranou nebo zvíře. Dialog nabídne boj, útěk, výkupné, vyjednávání nebo vyhnutí. Boj je **pozastavitelný v reálném čase**: loď je rozdělená na místnosti podle modulů, energii mezi zbraně, štíty, motory a podporu života rozdělujete živě, míříš na konkrétní místnost protivníka, posádka hasí, opravuje a ošetřuje. Zbraně: energetické (silné proti štítům), kinetické (proti trupu), rakety (procházejí štítem, munice z nákladu, koupíš ji ve stanici), iontové (vyřadí systém), dronové hangáry a teleportér pro abordáž. Hrozbu vidíš na mapě u každého systému a na trase. Kořist, rozebrání vraku a zkušenosti posádky jsou odměnou; boj se vyplatí jen někdy, obchodní hra bez boje zůstává plně hratelná (viz [docs/balance.md](docs/balance.md)).
+8. **Boj:** po skoku tě může zastavit pirát, lovec odměn, celnice, vrak s obranou nebo zvíře. Dialog nabídne boj, útěk, výkupné, vyjednávání nebo vyhnutí. Boj je **pozastavitelný v reálném čase**: loď je rozdělená na místnosti podle modulů, energii mezi zbraně, štíty, motory a podporu života rozdělujete živě, míříš na konkrétní místnost protivníka, posádka hasí, opravuje a ošetřuje. Zbraně: energetické (silné proti štítům), kinetické (proti trupu), rakety (procházejí štítem, munice z nákladu, koupíš ji ve stanici), iontové (vyřadí systém), dronové hangáry a teleportér pro abordáž. Hrozbu vidíš na mapě u každého systému a na trase. Kořist, rozebrání vraku a zkušenosti posádky jsou odměnou; boj se vyplatí jen někdy, obchodní hra bez boje zůstává plně hratelná.
 9. **Cíl a konce:** v galaxii se šíří **Šeď**, tichá hrozba, která pohlcuje systémy. Na hráči je, jestli ji zastaví, vyjedná s ní dohodu, uteče před ní, nebo si koupí moc, než zbude jen ticho. Hra má **5 konců** (věda, dohoda, exodus, nadvláda, pohlcení) a závěrečnou obrazovku se statistikami, rozhodnutími a osudy posádky. Po záchraně galaxie lze hrát dál bez hrozby. Délka hry je řádově 6 až 15 hodin.
 10. **Frakce:** pět frakcí vládne území na mapě (filtr *Frakce*). Reputace mění clo, kontroly a nabídku lodí; můžeš vstoupit a získávat hodnosti. Války mění hranice.
 11. **Základna:** na prozkoumaném tělese ji založíš (*Systém → těleso → Založit základnu*), postavíš doly, továrny, laboratoř, sklad, přístav, loděnici a hangár a necháš ji pracovat. Výzkum odemyká moduly a zpomaluje Šeď, lodě v hangáru obchodují samy.
@@ -105,7 +105,7 @@ Další užitečné příkazy:
 npm test             # Vitest, jádro simulace
 npm run test:cov     # + pokrytí
 npm run test:e2e     # Playwright (desktop 1440×900, mobil 390×844)
-npm run balance      # balanční simulátor, zapíše docs/balance.md
+npm run balance      # balanční simulátor, zapíše balance.md (mimo git)
 npm run lint         # ESLint + Prettier
 ```
 
@@ -129,7 +129,7 @@ Pro vlastní server stačí obsah `dist/` vystavit jako statické soubory (`BASE
 - `src/ui`: Preact + Signals, česky přes slovník `src/i18n/cs.ts`.
 - `src/sim`: boti a balanční simulátor (`npm run balance`).
 
-Podrobněji: [docs/DESIGN.md](docs/DESIGN.md) (systémy a vzorce), [docs/DECISIONS.md](docs/DECISIONS.md) (rozhodnutí), [docs/balance.md](docs/balance.md) (vyváženost), [docs/REVIEW-v1.md](docs/REVIEW-v1.md) (revize), [CLAUDE.md](CLAUDE.md) (jak přidat modul, zboží, událost…).
+Podrobněji: [CLAUDE.md](CLAUDE.md) (jak přidat modul, zboží, událost…).
 
 ## Licence
 
