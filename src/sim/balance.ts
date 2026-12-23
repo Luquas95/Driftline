@@ -1,5 +1,5 @@
 /**
- * Balance simulator: bots play many games headlessly, output goes to docs/balance.md.
+ * Balance simulator: bots play many games headlessly, output goes to balance.md (not tracked by git).
  * Usage: npm run balance -- [--seeds N] [--days D] [--quick] [--out path]
  */
 import { writeFileSync } from 'node:fs';
@@ -98,7 +98,7 @@ function startSection(seeds: number, days: number): string[] {
 function main(): void {
   const seeds = Number(arg('seeds', '10'));
   const days = Number(arg('days', '120'));
-  const out = arg('out', 'docs/balance.md');
+  const out = arg('out', 'balance.md');
   const strategies: Strategy[] = ['trader', 'hauler', 'miner', 'explorer', 'oracle', 'loop'];
   const results: Agg[] = [];
   const t0 = Date.now();

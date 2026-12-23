@@ -1,6 +1,6 @@
 /**
  * Headless combat balance: AI-vs-AI duels over ship configurations, plus loot-versus-repair economics.
- * Used by `npm run balance` (section in docs/balance.md) and by tests.
+ * Used by `npm run balance` (section in balance.md) and by tests.
  */
 import { ENEMIES } from '../content/enemies';
 import { GOODS_BY_ID } from '../content/goods';
@@ -209,7 +209,7 @@ export interface CombatReportOpts {
   tradeDays: number;
 }
 
-/** Markdown lines of the combat section of docs/balance.md. */
+/** Markdown lines of the combat section of balance.md. */
 export function combatReport(o: CombatReportOpts): string[] {
   const L: string[] = [];
   const hulls = DUEL_HULLS;
